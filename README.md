@@ -4,40 +4,28 @@ A full-stack task management application featuring a dynamic AI prioritization e
 
 ## 🚀 Key Features
 - **Dynamic AI Ranking**: Implemented a custom scoring algorithm using a **Sigmoid activation function** to map time-decay and task weights to a 0.0 - 1.0 probability-like score.
-- **Full-Stack Architecture**: Built with **FastAPI** to handle non-blocking I/O operations and **React** for a high-performance, responsive UI.
-- **Real-time Re-ranking**: Implemented "on-the-fly" computation where task scores are recalculated upon every fetch to ensure accurate time-sensitive ranking.
-- **Containerized Environment**: Fully orchestrated with **Docker Compose**, ensuring environment parity across development and production.
-- **Professional UX**: Multi-level sorting (Active vs. Completed) with automated visual feedback.
+- **Full-Stack Containerization**: Orchestrated with **Docker Compose**, isolating the frontend, backend, and database for seamless environment consistency.
+- **RESTful API Design**: High-performance backend built with **FastAPI** and **SQLAlchemy** **ORM** for reliable task data management.
+- **Modern UI**: Responsive task management interface built with **React**.
+- **CI/CD Pipeline**: Automated deployment and testing workflows via GitHub Actions.
 
 ## 🛠️ Tech Stack
-- **Frontend**: React.js, Lucide Icons, Axios
+- **Frontend**: React, Tailwind CSS
 - **Backend**: Python, FastAPI, SQLAlchemy
 - **Database**: PostgreSQL
-- **DevOps**: Docker, Docker Compose
+- **DevOps**: Docker, Docker Compose, Github Actions
 
 ---
 
 ## 📦 Getting Started
 ### Option 1: Docker (Recommended)
+Ensure you have Docker Desktop installed and running on your machine.
 1. Clone the repository: `git clone https://github.com/ejimful/ai-task-manager.git`
 2. Launch the entire environment (Frontend, Backend, Database) with a single command:
     ```bash
     docker-compose up --build
-3. Access the App: `http://localhost:3000`
-
-### Option 2: Manual Local Setup
-1. Backend (FastAPI)
-    ```bash
-    cd backend
-    python3 -m venv venv
-    source venv/bin/activate  # Windows: venv\Scripts\activate
-    pip install -r requirements.txt
-    uvicorn app.main:app --reload
-2. Frontend (React)
-    ```bash
-    cd frontend
-    npm install
-    npm start
+3. Frontend: http://localhost:3000<br>
+    Backend API (Swagger): http://localhost:8000/docs
 
 ---
 

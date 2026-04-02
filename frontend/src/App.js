@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
-import { CheckCircle, Brain, AlertCircle, Trash2, Calendar, AlignLeft, Star } from 'lucide-react';
+import { CheckCircle, Brain, Trash2, Calendar } from 'lucide-react';
 
 const API_URL = "http://127.0.0.1:8000/tasks/";
 
